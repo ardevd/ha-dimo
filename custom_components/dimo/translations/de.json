@@ -1,0 +1,24 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Die Integration ist bereits eingerichtet"
+        },
+        "error": {
+            "cannot_connect": "Fehler beim Verbinden mit DIMO. Prüfe die Protokolle",
+            "invalid_api_key": "Dein API-Schlüssel ist ungültig",
+            "invalid_auth": "Deine Zugangsdaten sind ungültig",
+            "invalid_client_id": "Deine Client-ID ist ungültig",
+            "no_vehicles": "Für dieses Konto sind keine Fahrzeuge freigegeben. Gib zuerst Fahrzeuge für deine App-Lizenz frei",
+            "unknown": "Unbekannter Fehler. Prüfe die Protokolle"
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "auth_provider": "Weiterleitungs-URI",
+                    "client_id": "Client-ID",
+                    "private_key": "API-Schlüssel"
+                }
+            }
+        }
+    }
+}
